@@ -1,0 +1,4 @@
+- Absorb <int n> <damage type>: Absorb negates the first `n` damage of type `damage type`. This can be a one-time effect, or recurring, such as each combat or each turn. Absorb can be thought of as `n` temporary hit points, only for the specified damage type.
+- Durability <int n>: When a card with durability is used, add a damage counter to it. When it has `n` damage counters, destroy it.
+- Ranged: This equipment can be used to make attacks against any target that is visible by its equipper.
+- Resist <int n> <damage type>: Reduces the incoming damage of type `damage type` by `n`.
