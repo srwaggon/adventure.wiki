@@ -1,0 +1,11 @@
+- Ability: Special actions that a character can make.
+- Action: 
+- Class: 
+- Creature: 
+- Enchantment: Spells that grant ongoing effects.
+- Item: 
+- Passive Ability: Abilities that grant ongoing effects.
+- Reaction: Actions that a character can make in response to another action. Often these have conditions to being played.
+- Spell: Actions that a character can make that are magical in nature. Sometimes these can be played as reactions.
+- Status: 
+- Whim: Single use ability
